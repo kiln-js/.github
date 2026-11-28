@@ -53,6 +53,12 @@ Open `http://localhost:3000`. Adding a file under `app/pages` adds a route, with
 | [`@kiln-js/client`](https://github.com/kiln-js/client) | Hydration, client navigation, and `Link` |
 | [`@kiln-js/vite-plugin`](https://github.com/kiln-js/vite-plugin) | Route table, title rewrite, and the server-only import guard for Vite |
 | [`@kiln-js/md`](https://github.com/kiln-js/md) | Markdown pages with every tag styled by a component you control |
+| [`@kiln-js/auth`](https://github.com/kiln-js/auth) | Session management, password hashing, OAuth providers, and auth adapters |
+| [`@kiln-js/cache`](https://github.com/kiln-js/cache) | Cached loaders, tag revalidation, stale-while-revalidate, and cache adapters |
+| [`@kiln-js/db`](https://github.com/kiln-js/db) | Schema models, database client adapters, query telemetry, and health checks |
+| [`@kiln-js/image`](https://github.com/kiln-js/image) | Responsive `Image` component and image transformation handler |
+| [`@kiln-js/adapter-bun`](https://github.com/kiln-js/adapter-bun) | Standalone Bun server output (`Bun.serve` and `Bun.file`) |
+| [`@kiln-js/adapter-node`](https://github.com/kiln-js/adapter-node) | Standalone Node.js server output with asset caching and gzip compression |
 | [`@kiln-js/adapter-vercel`](https://github.com/kiln-js/adapter-vercel) | Vercel Edge output |
 
 Install only what a project needs. Most apps use `cli`, `server`, and `client`.
